@@ -46,9 +46,9 @@ Write a pytest suite covering the core functionality and the ranking algorithm: 
 ## Session 4 — 2026-12-19
 
 ## What I asked the model to do
-Generate a final verification checklist based on the deliverables and help me check whether anything was missing before submission: seven repository items, pytest passing, interface starting, `SPEC.md` matching code, `AI_LOG.md` complete, and a fresh-folder clone test.
+Improve `README.md`. Generate a final verification checklist based on the deliverables and help me check whether anything was missing before submission: seven repository items, pytest passing, interface starting, `SPEC.md` matching code, `AI_LOG.md` complete, and a fresh-folder clone test.
 
-## What I kept**
+## What I kept
 - The checklist of required deliverables
 
 ## What I changed and why
